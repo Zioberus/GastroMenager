@@ -1,0 +1,6 @@
+[2026-01-06T21:20:11.181095900] userId=1 date=2026-01-06 cashEnd=123.45 terminal=987.65 uwagi=testowe_uwagi result=DAY_CLOSED
+[2026-01-06T22:00:40.594324] userId=1 date=2026-01-06 cashEnd=0.00 terminal=0.00 uwagi= result=DAY_ALREADY_CLOSED
+[2026-01-06T22:45:00.791805600] userId=1 date=2026-01-06 cash=2000 terminal=500 obrot=3000 roznica=-500.00 uwagi=Skra result=DAY_ALREADY_CLOSED
+[2026-01-06T22:45:29.006443700] userId=1 date=2026-01-06 cash=0.00 terminal=0.00 obrot=0.00 roznica=0.00 uwagi= result=DAY_ALREADY_CLOSED
+[2026-01-06T22:45:34.119029100] userId=1 date=2026-01-06 cash=0.00 terminal=0.00 obrot=0.00 roznica=0.00 uwagi= result=DAY_ALREADY_CLOSED
+[2026-01-06T22:53:27.874926800] userId=1 date=2026-01-06 cash=2000 terminal=500 obrot=3000 roznica=-500.00 uwagi= result=DAY_ALREADY_CLOSED

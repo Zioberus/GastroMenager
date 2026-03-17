@@ -1,0 +1,2 @@
+[2026-01-10T11:33:27.117048200] userId=2 date=2026-01-10 cash=1000 terminal=1000 obrot=3200 roznica=-1200.00 uwagi= result=DAY_CLOSED_WARN
+[2026-01-10T11:33:55.772095700] userId=2 date=2026-01-10 cash=1000 terminal=1000 obrot=2000 roznica=0.00 uwagi= result=DAY_ALREADY_CLOSED

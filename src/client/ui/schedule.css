@@ -1,0 +1,17 @@
+.schedule-table .column-header-background {
+    -fx-background-color: #0c5a72;
+}
+.schedule-table .column-header .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+.schedule-table .table-row-cell:filled:odd {
+    -fx-background-color: #d8eef9;
+}
+.schedule-table .table-row-cell:filled:even {
+    -fx-background-color: #c7e5f6;
+}
+.schedule-table .table-cell {
+    -fx-border-color: rgba(0,0,0,0.15);
+    -fx-padding: 6 8 6 8;
+}
